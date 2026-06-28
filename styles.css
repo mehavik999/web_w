@@ -19,6 +19,14 @@ h1{
 
 h1:hover { animation: color-change 3s infinite; }
 
+p{
+    color: #333;
+    font-size: 20px;
+    animation: colorChange 5s infinite;
+}
+
+p:hover { animation: color-change 3s infinite; }
+
 iframe {
     border: 3px solid #5c2d2d;
     border-radius: 10px;
